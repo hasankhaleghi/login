@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Signup Form</title>
+    <link rel="stylesheet" href="SignUp_LogIn_Form.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+  <body>
+
+    <!-- credits to the writter @leonam-silva-de-souza -->
+      <div class="container">
+          <div class="form-box login">
+              <form id="login-form">
+                  <h1>Login</h1>
+                  <div class="input-box">
+                      <input id="login-email" type="email" placeholder="Email" autocomplete="email" required>
+                      <i class='bx bxs-user'></i>
+                  </div>
+                  <div class="input-box">
+                      <input id="login-password" type="password" placeholder="Password" autocomplete="current-password" required>
+                      <i class='bx bxs-lock-alt' ></i>
+                  </div>
+                  <button type="submit" class="btn">Login</button>
+                  <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+              </form>
+          </div>
+
+          <div class="form-box register">
+              <form id="register-form">
+                  <h1>Registration</h1>
+                  <div class="input-box">
+                      <input id="register-username" type="text" placeholder="Username" autocomplete="username" required>
+                      <i class='bx bxs-user'></i>
+                  </div>
+                  <div class="input-box">
+                      <input id="register-email" type="email" placeholder="Email" autocomplete="email" required>
+                      <i class='bx bxs-envelope' ></i>
+                  </div>
+                  <div class="input-box">
+                      <input id="register-password" type="password" placeholder="Password" autocomplete="new-password" required>
+                      <i class='bx bxs-lock-alt' ></i>
+                  </div>
+                  <button type="submit" class="btn">Register</button>
+                  <p class="form-status" id="register-status" role="status" aria-live="polite"></p>
+              </form>
+          </div>
+
+          <div class="toggle-box">
+              <div class="toggle-panel toggle-left">
+                  <h1>Hello, Welcome!</h1>
+                  <p>Don't have an account?</p>
+                  <button class="btn register-btn">Register</button>
+              </div>
+
+              <div class="toggle-panel toggle-right">
+                  <h1>Welcome Back!</h1>
+                  <p>Already have an account?</p>
+                  <button class="btn login-btn">Login</button>
+              </div>
+          </div>
+      </div>
+
+      <script type="module" src="SignUp_LogIn_Form.js"></script>
+  </body>
+</html>
